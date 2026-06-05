@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Environment variables - NEVER commit secrets
+.env
+.env.local
+.env.*.local
+.env.production
+*.env
+
+# Build outputs
+dist/
+build/
+out/
+
+# UmiJS / Frontend
+.umi/
+.umi-production/
+.umi-test/
+src/.umi/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Uploaded files (if any)
+uploads/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Package lock - use yarn.lock or pnpm-lock.yaml
+package-lock.json
